@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Менеджер паролей</string>
+
+    <!-- Экран входа -->
+    <string name="pin_title">Менеджер паролей</string>
+    <string name="pin_hint">Введите PIN-код</string>
+    <string name="login_button">Войти</string>
+    <string name="pin_create">Придумайте PIN-код из 4 цифр</string>
+    <string name="pin_repeat">Повторите PIN-код</string>
+    <string name="pin_wrong">Неверный PIN-код</string>
+    <string name="pin_saved">PIN-код сохранён</string>
+
+    <!-- Список записей -->
+    <string name="records_title">Мои пароли</string>
+    <string name="add_record">Добавить запись</string>
+    <string name="empty_records">Пока нет сохранённых записей</string>
+    <string name="copy">Копировать</string>
+    <string name="open_site">Открыть сайт</string>
+    <string name="copied">Пароль скопирован</string>
+
+    <!-- Добавление записи -->
+    <string name="add_title">Новая запись</string>
+    <string name="site_hint">Сайт</string>
+    <string name="login_hint">Логин</string>
+    <string name="password_hint">Пароль</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="fill_fields">Заполните все поля</string>
+    <string name="save_error">Не удалось сохранить запись</string>
+
+    <!-- Надёжность пароля -->
+    <string name="strength_empty">Надёжность пароля</string>
+    <string name="strength_weak">Надёжность: слабый</string>
+    <string name="strength_medium">Надёжность: средний</string>
+    <string name="strength_strong">Надёжность: сильный</string>
+</resources>
